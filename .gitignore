@@ -24,3 +24,6 @@ test.ts
 TestData
 wa-logs*
 coverage
+# Baileys local authentication
+baileys_auth_info/
+wa-logs.txt
