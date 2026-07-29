@@ -27,3 +27,6 @@ coverage
 # Baileys local authentication
 baileys_auth_info/
 wa-logs.txt
+sidecar/dist/
+sidecar/storage/
+storage/sessions/
